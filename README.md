@@ -1,5 +1,6 @@
 # LumaFeed
 
+[![Version](https://img.shields.io/badge/version-2.0.0-146b52)](docs/VERSION-2.md)
 [![Java](https://img.shields.io/badge/Java-17-1f6feb)](https://www.java.com/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-2.3-6db33f)](https://spring.io/projects/spring-boot)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-4479a1)](https://www.mysql.com/)
@@ -7,6 +8,9 @@
 
 LumaFeed 是一个本地生活内容社区，支持探店笔记、话题讨论、关注 Feed、点赞、
 签到、附近商户和优惠券秒杀。项目使用独立品牌、包名和数据库结构。
+
+当前公开版本为 **v2.0.0**。第二版重点从“功能可用”推进到“Redis 数据一致性、
+热点读性能和可量化压测”，完整演进记录见 [docs/VERSION-2.md](docs/VERSION-2.md)。
 
 ## 项目矩阵
 
